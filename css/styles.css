@@ -1,0 +1,126 @@
+/* 
+  Універсальний селектор
+  Селектор тега
+  Селектор id
+  Селектор класа
+  Селектор нащадка
+  Дочірній селектор
+*/
+
+/* 
+Універсальний селектор
+
+  * {
+    color: teal;
+  } 
+*/
+
+/* 
+Селектор тега
+
+h1 {
+  color: teal;
+}
+
+p {
+  color: tomato;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+*/
+
+/* 
+Селектор id
+
+#title {
+  color: teal;
+}
+
+#description,
+#second-description {
+  color: tomato;
+}
+*/
+
+/* 
+Селектор класа
+
+.main-title {
+  color: teal;
+}
+
+.text {
+  color: tomato;
+}
+*/
+
+/* 
+Селектор нащадка
+
+.section-title {
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.hero-section .section-title {
+  color: teal;
+}
+
+.about-section .section-title {
+  color: tomato;
+}
+*/
+
+/* 
+Дочірній селектор
+
+.item {
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.menu > .item {
+  border: 1px solid red;
+}
+*/
+
+/* 10 */
+/* .main-title {
+  color: teal;
+} */
+
+/* 100 */
+/* #title {
+  color: tomato;
+} */
+
+/* 1 */
+/* h1 {
+  color: bisque; */
+/* } */
+
+/* 2 */
+/* body h1 {
+  color: aqua;
+} */
+
+/* .main-title {
+  color: tomato;
+}
+
+body {
+  color: teal;
+}
+
+a {
+  color: inherit;
+} */
