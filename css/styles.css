@@ -78,17 +78,34 @@ body {
 /* ================ /COMMON STYLES ================ */
 
 /* ================ PAGE HEADER STYLES ================ */
+.page-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 90px;
+}
+
 .page-navigation {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-grow: 1;
 }
 
 .site-logo {
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+
   font-weight: 700;
   font-size: 18px;
   line-height: 1.11;
   letter-spacing: -0.03em;
+}
+
+.site-logo-icon {
+  width: 24px;
+  height: 24px;
 }
 
 .page-menu {
@@ -104,12 +121,35 @@ body {
   letter-spacing: -0.02em;
   padding-top: 30px;
   padding-bottom: 30px;
+  transition: color 250ms linear;
 }
 
 .page-menu-link:hover,
 .page-menu-link:focus {
   color: rgb(253 146 34);
 }
+
+.social-list {
+  display: flex;
+  column-gap: 18px;
+}
+
+.social-list-link {
+  display: block;
+  line-height: 0;
+  stroke: rgb(17 17 17);
+  transition: stroke 250ms linear;
+}
+
+.social-list-link:hover,
+.social-list-link:focus {
+  stroke: rgb(253 146 34);
+}
+
+.social-list-icon {
+  fill: none;
+}
+
 /* ================ /PAGE HEADER STYLES ================ */
 
 /* ================ HERO STYLES ================ */
@@ -117,9 +157,12 @@ body {
   max-width: 1200px;
   margin-left: auto;
   margin-right: auto;
-  background-color: rgb(30 24 35);
   color: rgb(255 255 255);
   border-radius: 30px;
+  background-image:
+    linear-gradient(rgb(30 24 35 / 0.4), rgb(30 24 35 / 0.4)), url('../images/hero/bg.jpg');
+  background-size: cover;
+  background-color: rgb(30 24 35);
 }
 
 .hero-section-container {
@@ -152,6 +195,9 @@ body {
   border-radius: 100px;
   border: none;
   margin-right: 14px;
+  transition:
+    background-color 250ms linear,
+    color 250ms linear;
 }
 
 .buy-now-btn:hover,
@@ -168,24 +214,52 @@ body {
   border: 1px solid #fff;
   border-radius: 100px;
   text-align: center;
+  transition:
+    color 250ms linear,
+    border-color 250ms linear;
 }
 
 .how-made-link:hover,
 .how-made-link:focus {
   color: rgb(253 146 34);
+  border-color: rgb(253 146 34);
 }
 
 .scroll-down-link {
+  display: flex;
+  align-items: center;
+  column-gap: 14px;
+  margin-left: auto;
   font-size: 14px;
   font-weight: 500;
   line-height: 1.3;
   letter-spacing: -0.03em;
-  margin-left: auto;
+  transition: color 250ms linear;
 }
 
 .scroll-down-link:hover,
 .scroll-down-link:focus {
   color: rgb(253 146 34);
+}
+
+.scroll-down-icon-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  fill: rgb(253 146 34);
+  transition:
+    background-color 250ms linear,
+    fill 250ms linear;
+}
+
+.scroll-down-link:hover .scroll-down-icon-wrapper,
+.scroll-down-link:focus .scroll-down-icon-wrapper {
+  background-color: rgb(253 146 34);
+  fill: rgb(255 255 255);
 }
 /* ================ /HERO STYLES ================ */
 
@@ -210,7 +284,30 @@ body {
 }
 
 .benefits-list-item {
+  position: relative;
   width: calc((100% - 2 * 88px) / 3);
+}
+
+.benefits-list-item:not(:last-child)::after {
+  position: absolute;
+  top: 50%;
+  right: -18px;
+  width: 1px;
+  height: 124px;
+  transform: translateY(-50%);
+  background-color: #ffffff80;
+  content: '';
+}
+
+.benefits-icon-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  margin-bottom: 22px;
 }
 
 .benefits-list-title {
@@ -253,10 +350,12 @@ body {
 }
 
 .ingredients-list-item {
+  position: relative;
   width: calc((100% - 3 * 24px) / 4);
   border-radius: 15px;
   border: 1px solid #fd9222;
   padding: 28px 32px;
+  overflow: hidden;
 }
 
 .ingredients-list-item:first-child {
@@ -280,6 +379,60 @@ body {
   line-height: 1.3;
   letter-spacing: -0.02em;
   text-transform: uppercase;
+}
+
+.ingredient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(255 255 255);
+  color: rgb(17 17 17);
+  border-radius: 15px;
+  padding: 20px;
+  overflow: auto;
+  transform: translateY(100%);
+  transition: transform 250ms linear;
+}
+
+.ingredients-list-item:hover .ingredient-overlay {
+  transform: translateY(0%);
+}
+
+.ingredient-title {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.categories-list {
+  display: flex;
+  column-gap: 6px;
+  margin-bottom: 14px;
+}
+
+.categories-list-item {
+  font-size: 10px;
+  line-height: 1.2;
+  padding: 6px 16px;
+  border: 1px solid rgb(253 146 34);
+  border-radius: 35px;
+  background-color: rgb(253 146 34);
+  color: rgb(255 255 255);
+}
+
+.categories-list-item:last-child {
+  background-color: rgb(250 250 250);
+  color: rgb(17 17 17);
+}
+
+.ingredient-description {
+  font-size: 14px;
+  line-height: 1.29;
+  letter-spacing: -0.02em;
 }
 
 /* ================ /INGREDIENTS STYLES ================ */
@@ -313,9 +466,23 @@ body {
 }
 
 .how-made-list-item {
+  position: relative;
   font-size: 14px;
   line-height: 1.3;
   letter-spacing: -0.02em;
+  padding-left: 16px;
+}
+
+.how-made-list-item::before {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border: 1px solid #eceded;
+  border-radius: 50%;
+  background-color: #4c4c4c;
+  content: '';
 }
 
 .how-made-list-item:not(:last-child) {
@@ -325,7 +492,7 @@ body {
 
 /* ================ REVIEWS STYLES ================ */
 .reviews-section-title {
-  margin-bottom: 50px;
+  margin-bottom: 91px;
 }
 
 .reviews-list {
@@ -335,6 +502,7 @@ body {
 }
 
 .reviews-list-item {
+  position: relative;
   width: calc((100% - 2 * 28px) / 3);
   /* 
     rgba(17, 17, 17, 0.1);
@@ -346,6 +514,13 @@ body {
   background-color: rgb(255 255 255);
 
   padding: 56px 24px 24px 24px;
+}
+
+.reviews-list-avatar {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .reviews-list-fullname {
@@ -372,9 +547,12 @@ body {
   padding: 14px 40px;
   font-size: 18px;
   font-weight: 600;
-  border: 1px solid #fd9222;
+  border: 1px solid rgb(253 146 34);
   border-radius: 100px;
   background-color: transparent;
+  transition:
+    color 250ms linear,
+    background-color 250ms linear;
 }
 
 .leave-review-btn:hover,
@@ -425,6 +603,7 @@ body {
   font-size: 14px;
   line-height: 1.3;
   letter-spacing: -0.02em;
+  transition: color 250ms linear;
 }
 
 .contact-list-link:hover,

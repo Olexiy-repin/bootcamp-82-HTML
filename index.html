@@ -25,11 +25,16 @@
   <body>
     <!-- PAGE HEADER -->
     <header class="page-header">
-      <div class="container">
+      <div class="container page-header-container">
         <nav class="page-navigation">
           <a class="site-logo" href="./index.html">
-            <i>Simply</i>
-            Chocolate
+            <span class="site-logo-text">
+              <i>Simply</i>
+              Chocolate
+            </span>
+            <svg class="site-logo-icon">
+              <use href="./images/icons.svg#icon-logo"></use>
+            </svg>
           </a>
 
           <ul class="page-menu">
@@ -44,6 +49,22 @@
             </li>
           </ul>
         </nav>
+        <ul class="social-list">
+          <li class="social-list-item">
+            <a href="" class="social-list-link">
+              <svg class="social-list-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-instagram"></use>
+              </svg>
+            </a>
+          </li>
+          <li class="social-list-item">
+            <a href="" class="social-list-link">
+              <svg class="social-list-icon" width="24" height="24">
+                <use href="./images/icons.svg#icon-twitter"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
       </div>
     </header>
     <main>
@@ -56,7 +77,14 @@
           <div class="hero-section-bottom-content">
             <button class="buy-now-btn" type="button">Buy now</button>
             <a class="how-made-link" href="#making-process">How it’s made</a>
-            <a class="scroll-down-link" href="#benefits">scroll down</a>
+            <a class="scroll-down-link" href="#benefits">
+              scroll down
+              <div class="scroll-down-icon-wrapper">
+                <svg width="22" height="22">
+                  <use href="./images/icons.svg#icon-scroll-down"></use>
+                </svg>
+              </div>
+            </a>
           </div>
         </div>
       </section>
@@ -66,6 +94,11 @@
           <h2 class="visually-hidden">Our benefits</h2>
           <ul class="benefits-list">
             <li class="benefits-list-item">
+              <div class="benefits-icon-wrapper">
+                <svg width="32" height="32">
+                  <use href="./images/icons.svg#icon-chocolate"></use>
+                </svg>
+              </div>
               <h3 class="benefits-list-title">Unsurpassed taste</h3>
               <p class="benefits-list-text">
                 Crafted with the finest quality cocoa beans and a dedication to perfection, each
@@ -74,6 +107,11 @@
               </p>
             </li>
             <li class="benefits-list-item">
+              <div class="benefits-icon-wrapper">
+                <svg width="32" height="32">
+                  <use href="./images/icons.svg#icon-coin"></use>
+                </svg>
+              </div>
               <h3 class="benefits-list-title">Affordable price</h3>
               <p class="benefits-list-text">
                 Indulge in high-quality chocolate without breaking the bank with Simply Chocolate's
@@ -83,6 +121,11 @@
               </p>
             </li>
             <li class="benefits-list-item">
+              <div class="benefits-icon-wrapper">
+                <svg width="32" height="32">
+                  <use href="./images/icons.svg#icon-spoon"></use>
+                </svg>
+              </div>
               <h3 class="benefits-list-title">Own production</h3>
               <p class="benefits-list-text">
                 We take pride in our own production process, ensuring that every step is carefully
@@ -115,6 +158,20 @@
                 height="156"
               />
               <h3 class="ingredients-list-title">milk chocolate</h3>
+
+              <div class="ingredient-overlay">
+                <h3 class="ingredient-title">Milk chocolate</h3>
+                <ul class="categories-list">
+                  <li class="categories-list-item">chocolate</li>
+                  <li class="categories-list-item">the benefits</li>
+                </ul>
+                <p class="ingredient-description">
+                  Milk chocolate is a solid chocolate confectionery containing cocoa, sugar and
+                  milk. It is the most consumed type of chocolate. Chocolate was originally sold and
+                  consumed as a beverage in pre-Columbian times. Although four-fifths of all milk
+                  chocolate is sold in the United States and Europe.
+                </p>
+              </div>
             </li>
             <li class="ingredients-list-item">
               <img
@@ -125,6 +182,20 @@
                 height="156"
               />
               <h3 class="ingredients-list-title">milk</h3>
+
+              <div class="ingredient-overlay">
+                <h3 class="ingredient-title">Milk</h3>
+                <ul class="categories-list">
+                  <li class="categories-list-item">Milk</li>
+                  <li class="categories-list-item">the benefits</li>
+                </ul>
+                <p class="ingredient-description">
+                  Milk is a white liquid food produced by the mammary glands of mammals. It is the
+                  primary source of nutrition for young mammals (including breastfed human infants)
+                  before they are able to digest solid food.Early-lactation milk, which is called
+                  colostrum, contains antibodies that strengthen the immune system.
+                </p>
+              </div>
             </li>
             <li class="ingredients-list-item">
               <img
@@ -135,6 +206,20 @@
                 height="156"
               />
               <h3 class="ingredients-list-title">nuts</h3>
+
+              <div class="ingredient-overlay">
+                <h3 class="ingredient-title">Nuts</h3>
+                <ul class="categories-list">
+                  <li class="categories-list-item">Nuts</li>
+                  <li class="categories-list-item">the benefits</li>
+                </ul>
+                <p class="ingredient-description">
+                  Almonds, pistachios, and walnuts are some types of nuts that contain healthy
+                  nutrients. When eaten as part of a nutrient-dense diet, these 9 nuts may offer
+                  benefits such as reducing your risk of heart disease. They’re a good source of
+                  fiber, healthy fats, and plant protein. Plus, they’re great on their own.
+                </p>
+              </div>
             </li>
             <li class="ingredients-list-item">
               <img
@@ -145,6 +230,20 @@
                 height="156"
               />
               <h3 class="ingredients-list-title">semi - sweet chocolate</h3>
+
+              <div class="ingredient-overlay">
+                <h3 class="ingredient-title">semi - sweet chocolate</h3>
+                <ul class="categories-list">
+                  <li class="categories-list-item">sweet chocolate</li>
+                  <li class="categories-list-item">the benefits</li>
+                </ul>
+                <p class="ingredient-description">
+                  Semi-sweet chocolate has a cocoa solid content of 35 to 65%. One of the best ways
+                  to gain an understanding of this type of chocolate is to compare it to a different
+                  type of chocolate. Semisweet is darker than milk chocolate. In a taste comparison,
+                  it has a slightly bitter taste whereas milk chocolate is sweeter and more mellow.
+                </p>
+              </div>
             </li>
           </ul>
         </div>
@@ -297,3 +396,14 @@
     h2
 
 -->
+
+<!-- <li>
+  <div>
+    <img src="" alt="" />
+    <p class="overlay"></p>
+  </div>
+  <div>
+    <h3></h3>
+    <p></p>
+  </div>
+</li> -->
