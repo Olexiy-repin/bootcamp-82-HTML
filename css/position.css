@@ -26,6 +26,9 @@ body {
 }
 
 .red {
+  position: sticky;
+  top: 0;
+
   width: 140px;
   height: 140px;
   background-color: #e74c3c;
