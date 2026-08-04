@@ -1,0 +1,142 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+
+  <body>
+    <form class="order-form">
+      <label class="order-form-field-label" for="user-name">
+        Your name<sup class="required-color">*</sup>
+      </label>
+      <input
+        class="order-form-field"
+        id="user-name"
+        name="user-name"
+        type="text"
+        placeholder="Oleksii"
+        required
+        minlength="2"
+      />
+
+      <label class="order-form-field-label" for="user-email">
+        Your email<sup class="required-color">*</sup>
+      </label>
+      <input
+        class="order-form-field"
+        id="user-email"
+        name="user-email"
+        type="email"
+        placeholder="test@gmail.com"
+        required
+      />
+
+      <label class="order-form-field-label" for="user-tel">
+        Your phone number<sup class="required-color">*</sup>
+      </label>
+      <input
+        class="order-form-field"
+        id="user-tel"
+        name="user-tel"
+        type="tel"
+        placeholder="xxx-xxx-xx-xx"
+        required
+        pattern="[0-9]{3}-[0-9]{3}-[0-9]{2}-[0-9]{2}"
+        title="xxx-xxx-xx-xx"
+      />
+
+      <fieldset class="pizza-size-wrapper">
+        <legend class="pizza-size-title">Pizza size</legend>
+        <ul class="pizza-size-list">
+          <li class="pizza-size-list-item">
+            <input type="radio" id="pizza-size-s" name="pizza-size" value="s" />
+            <label for="pizza-size-s">s</label>
+          </li>
+          <li class="pizza-size-list-item">
+            <input type="radio" id="pizza-size-m" name="pizza-size" value="m" />
+            <label for="pizza-size-m">m</label>
+          </li>
+          <li class="pizza-size-list-item">
+            <input type="radio" id="pizza-size-l" name="pizza-size" value="l" />
+            <label for="pizza-size-l">l</label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <fieldset class="additional-wrapper">
+        <legend class="additional-title">Additional ingredients</legend>
+        <ul class="additional-list">
+          <li class="additional-list-item">
+            <label>
+              <input type="checkbox" name="additional-ingredients" value="cheese" />
+              Cheese
+            </label>
+          </li>
+          <li class="additional-list-item">
+            <label>
+              <input type="checkbox" name="additional-ingredients" value="peperoni" />
+              Peperoni
+            </label>
+          </li>
+          <li class="additional-list-item">
+            <label>
+              <input type="checkbox" name="additional-ingredients" value="mushrooms" />
+              Mushrooms
+            </label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <label class="order-form-message-wrapper">
+        <span class="order-form-message-label">Your comment</span>
+        <textarea
+          class="order-form-message"
+          name="user-message"
+          placeholder="Enter your text..."
+        ></textarea>
+      </label>
+
+      <select class="order-form-city" name="user-city">
+        <option value="" disabled selected>--- Select a city ---</option>
+
+        <optgroup label="Kyiv region">
+          <option value="kyiv">Kyiv</option>
+          <option value="irpin">Irpin</option>
+          <option value="bucha">Bucha</option>
+        </optgroup>
+
+        <optgroup label="Poltava region">
+          <option value="poltava">Poltava</option>
+          <option value="kremenchuk">Kremenchuk</option>
+          <option value="globino">Globino</option>
+        </optgroup>
+      </select>
+
+      <div>
+        <input
+          type="checkbox"
+          class="policy-checkbox visually-hidden"
+          name="privacy-policy"
+          id="policy-checkbox"
+        />
+        <label class="policy-checkbox-label" for="policy-checkbox">
+          <span class="custom-policy-checkbox"></span>
+          Погоджуюсь з політикою конфіденційності
+        </label>
+      </div>
+
+      <div class="order-form-btn-wrapper">
+        <button class="order-form-btn order-form-btn-submit" type="submit">Submit</button>
+        <button class="order-form-btn order-form-btn-reset" type="reset">Clear</button>
+      </div>
+    </form>
+  </body>
+</html>
