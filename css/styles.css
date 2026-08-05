@@ -610,4 +610,260 @@ body {
 .contact-list-link:focus {
   color: rgb(253 146 34);
 }
+
+.page-footer-bottom-block {
+  display: flex;
+  align-items: center;
+}
+
+.subscribe-form {
+  display: flex;
+  column-gap: 8px;
+}
+
+.subscribe-form-field {
+  width: 313px;
+  height: 52px;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  border: 1.5px solid rgb(255 255 255 / 0.15);
+  border-radius: 30px;
+  padding-left: 24px;
+  padding-right: 24px;
+  background-color: transparent;
+  color: rgb(255 255 255);
+  transition: border-color 250ms linear;
+}
+
+.subscribe-form-field:focus {
+  outline: none;
+  border-color: rgb(253 146 34);
+}
+
+.subscribe-form-field::placeholder {
+  color: rgb(255 255 255 / 0.3);
+}
+
+.subscribe-form-sbmt-btn {
+  min-width: 137px;
+  border: none;
+  border-radius: 100px;
+  padding: 17px 40px;
+  color: rgb(255 255 255);
+  background-color: rgb(253 146 34);
+  transition:
+    color 250ms linear,
+    background-color 250ms linear;
+}
+
+.subscribe-form-sbmt-btn:hover,
+.subscribe-form-sbmt-btn:focus {
+  background-color: rgb(252 241 224);
+  color: rgb(253 146 34);
+}
+
 /* ================ /PAGE FOOTER STYLES ================ */
+
+/* ================  BACKDROP WITH MODAL STYLES ================ */
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: rgb(17 17 17 / 0.5);
+
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+
+  transition:
+    opacity 250ms linear,
+    visibility 250ms linear;
+}
+
+.backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+}
+
+.modal {
+  position: relative;
+  width: 517px;
+  height: 794px;
+  padding: 40px;
+  border-radius: 15px;
+  background-color: rgb(250 250 250);
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  line-height: 0;
+  stroke: rgb(17 17 17);
+  transition: stroke 250ms linear;
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:focus {
+  stroke: rgb(253 146 34);
+}
+
+.modal-slogan {
+  width: 298px;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.17;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+}
+/* ================ /BACKDROP WITH MODAL STYLES ================ */
+
+/* ================ REVIEW FORM STYLES ================ */
+.review-form-field-wrapper {
+  margin-bottom: 18px;
+}
+
+.review-form-field-label {
+  display: block;
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  color: rgb(64 64 64 / 0.3);
+  margin-bottom: 8px;
+}
+
+.review-form-input-wrapper {
+  position: relative;
+}
+
+.review-form-field {
+  width: 100%;
+  height: 68px;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  border: 1px solid rgb(17 17 17 / 0.05);
+  border-radius: 13px;
+  padding-left: 62px;
+  padding-right: 24px;
+  background-color: transparent;
+  transition: border-color 250ms linear;
+}
+
+.review-form-field:focus {
+  outline: none;
+  border-color: rgb(253 146 34);
+}
+
+.review-form-field-icon {
+  position: absolute;
+  top: 50%;
+  left: 24px;
+  transform: translateY(-50%);
+  stroke: rgb(64 64 64);
+  transition: stroke 250ms linear;
+}
+
+/* .review-form-input-wrapper:focus-within .review-form-field-icon {
+  stroke: rgb(253 146 34);
+} */
+
+.review-form-field:focus + .review-form-field-icon {
+  stroke: rgb(253 146 34);
+}
+
+.review-form-message {
+  width: 100%;
+  height: 137px;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  border: 1px solid rgb(17 17 17 / 0.05);
+  border-radius: 13px;
+  background-color: transparent;
+  padding: 22px 24px;
+  resize: none;
+  transition: border-color 250ms linear;
+}
+
+.review-form-message:focus {
+  outline: none;
+  border-color: rgb(253 146 34);
+}
+
+.review-form-message::placeholder {
+  color: rgb(64 64 64 / 0.3);
+}
+
+.review-form-policy-wrapper {
+  margin-bottom: 40px;
+}
+
+.review-form-policy-label {
+  display: flex;
+  align-items: center;
+  column-gap: 12px;
+}
+
+.review-form-custom-checkbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgb(17 17 17 / 0.14);
+  border-radius: 6px;
+  fill: transparent;
+}
+
+.review-form-policy-checkbox:checked + .review-form-policy-label > .review-form-custom-checkbox {
+  background-color: rgb(253 146 34);
+  fill: rgb(255 255 255);
+}
+
+.review-form-policy-checkbox:focus + .review-form-policy-label > .review-form-custom-checkbox {
+  outline: 2px solid rgb(0 0 255 / 0.5);
+}
+
+.review-form-policy-label-text {
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  color: rgb(64 64 64 / 0.6);
+}
+
+.privacy-policy-link {
+  color: rgb(253 146 34);
+  text-decoration: underline;
+}
+
+.review-form-submit-btn {
+  min-width: 117px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 100px;
+  padding: 14px 40px;
+  background-color: rgb(253 146 34);
+  color: rgb(255 255 255);
+  border: none;
+  transition:
+    color 250ms linear,
+    background-color 250ms linear;
+}
+
+.review-form-submit-btn:hover,
+.review-form-submit-btn:focus {
+  background-color: rgb(252 241 224);
+  color: rgb(253 146 34);
+}
+/* ================ /REVIEW FORM STYLES ================ */
