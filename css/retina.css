@@ -30,12 +30,13 @@ body {
   justify-content: space-between;
 }
 
+/* Робота з фоном через @media (min-resolution: 192dpi) */
 /* 
 1x - 96dpi
 2x - 192dpi
 3x - 288dpi
 */
-@media screen {
+/* @media screen {
   .hero {
     max-width: 375px;
     min-height: 211px;
@@ -44,43 +45,98 @@ body {
     background-image: url('../images/retina/bg-mobile.jpg');
     background-size: cover;
   }
-}
+} */
 
 /* 0px - 767px and 2x+ */
-@media screen and (max-width: 767px) and (min-resolution: 192dpi) {
+/* @media screen and (max-width: 767px) and (min-resolution: 192dpi) {
   .hero {
     background-image: url('../images/retina/bg-mobile@2x.jpg');
   }
-}
+} */
 
 /* 768px+ */
-@media screen and (min-width: 768px) {
+/* @media screen and (min-width: 768px) {
   .hero {
     max-width: 768px;
     min-height: 432px;
     background-image: url('../images/retina/bg-tablet.jpg');
   }
-}
+} */
 
 /* 768px+ and 2x+ */
-@media screen and (min-width: 768px) and (min-resolution: 192dpi) {
+/* @media screen and (min-width: 768px) and (min-resolution: 192dpi) {
   .hero {
     background-image: url('../images/retina/bg-tablet@2x.jpg');
   }
-}
+} */
 
 /* 1200px+ */
-@media screen and (min-width: 1200px) {
+/* @media screen and (min-width: 1200px) {
   .hero {
     max-width: 1200px;
     min-height: 675px;
     background-image: url('../images/retina/bg-desktop.jpg');
   }
-}
+} */
 
 /* 1200px+ and 2x+ */
-@media screen and (min-width: 1200px) and (min-resolution: 192dpi) {
+/* @media screen and (min-width: 1200px) and (min-resolution: 192dpi) {
   .hero {
     background-image: url('../images/retina/bg-desktop@2x.jpg');
+  } */
+/* } */
+
+/* Робота з фоном через image-set() */
+@media screen {
+  .hero {
+    max-width: 375px;
+    min-height: 211px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: image-set(
+      url('../images/retina/avif/bg-mobile.avif') type('image/avif') 1x,
+      url('../images/retina/avif/bg-mobile@2x.avif') type('image/avif') 2x,
+
+      url('../images/retina/webp/bg-mobile.webp') type('image/webp') 1x,
+      url('../images/retina/webp/bg-mobile@2x.webp') type('image/webp') 2x,
+
+      url('../images/retina/jpeg/bg-mobile.jpg') type('image/jpeg') 1x,
+      url('../images/retina/jpeg/bg-mobile@2x.jpg') type('image/jpeg') 2x
+    );
+    background-size: cover;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .hero {
+    max-width: 768px;
+    min-height: 432px;
+    background-image: image-set(
+      url('../images/retina/avif/bg-tablet.avif') type('image/avif') 1x,
+      url('../images/retina/avif/bg-tablet@2x.avif') type('image/avif') 2x,
+
+      url('../images/retina/webp/bg-tablet.webp') type('image/webp') 1x,
+      url('../images/retina/webp/bg-tablet@2x.webp') type('image/webp') 2x,
+
+      url('../images/retina/jpeg/bg-tablet.jpg') type('image/jpeg') 1x,
+      url('../images/retina/jpeg/bg-tablet@2x.jpg') type('image/jpeg') 2x
+    );
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .hero {
+    max-width: 1200px;
+    min-height: 675px;
+    background-image: image-set(
+      url('../images/retina/avif/bg-desktop.avif') type('image/avif') 1x,
+      url('../images/retina/avif/bg-desktop@2x.avif') type('image/avif') 2x,
+
+      url('../images/retina/webp/bg-desktop.webp') type('image/webp') 1x,
+      url('../images/retina/webp/bg-desktop@2x.webp') type('image/webp') 2x,
+
+      url('../images/retina/jpeg/bg-desktop.jpg') type('image/jpeg') 1x,
+      url('../images/retina/jpeg/bg-desktop@2x.jpg') type('image/jpeg') 2x
+    );
   }
 }

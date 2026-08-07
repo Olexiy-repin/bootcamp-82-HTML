@@ -14,29 +14,112 @@
 
   <body>
     <div class="container">
-      <picture>
-        <source
-          srcset="
-            ../images/retina-picture/img-desktop.jpg    1x,
-            ../images/retina-picture/img-desktop@2x.jpg 2x
-          "
-          media="(min-width: 1200px)"
-        />
+      <ul>
+        <li>
+          <picture>
+            <source
+              srcset="
+                ../images/retina-picture/img-desktop.jpg    1x,
+                ../images/retina-picture/img-desktop@2x.jpg 2x
+              "
+              media="(min-width: 1200px)"
+            />
 
-        <source
-          srcset="
-            ../images/retina-picture/img-tablet.jpg    1x,
-            ../images/retina-picture/img-tablet@2x.jpg 2x
-          "
-          media="(min-width: 768px)"
-        />
+            <source
+              srcset="
+                ../images/retina-picture/img-tablet.jpg    1x,
+                ../images/retina-picture/img-tablet@2x.jpg 2x
+              "
+              media="(min-width: 768px)"
+            />
 
-        <img
-          srcset="../images/retina-picture/img-mobile@2x.jpg 2x"
-          src="../images/retina-picture/img-mobile.jpg"
-          alt="retina image"
-        />
-      </picture>
+            <img
+              srcset="../images/retina-picture/img-mobile@2x.jpg 2x"
+              src="../images/retina-picture/img-mobile.jpg"
+              alt="retina image"
+            />
+          </picture>
+        </li>
+        <li>
+          <picture>
+            <!-- DESKTOP -->
+            <source
+              srcset="
+                ../images/retina-picture/avif/img-desktop.avif    1x,
+                ../images/retina-picture/avif/img-desktop@2x.avif 2x
+              "
+              type="image/avif"
+              media="(min-width: 1200px)"
+            />
+            <source
+              srcset="
+                ../images/retina-picture/webp/img-desktop.webp    1x,
+                ../images/retina-picture/webp/img-desktop@2x.webp 2x
+              "
+              type="image/webp"
+              media="(min-width: 1200px)"
+            />
+            <source
+              srcset="
+                ../images/retina-picture/img-desktop.jpg    1x,
+                ../images/retina-picture/img-desktop@2x.jpg 2x
+              "
+              type="image/jpeg"
+              media="(min-width: 1200px)"
+            />
+
+            <!-- TABLET -->
+            <source
+              srcset="
+                ../images/retina-picture/avif/img-tablet.avif    1x,
+                ../images/retina-picture/avif/img-tablet@2x.avif 2x
+              "
+              type="image/avif"
+              media="(min-width: 768px)"
+            />
+            <source
+              srcset="
+                ../images/retina-picture/webp/img-tablet.webp    1x,
+                ../images/retina-picture/webp/img-tablet@2x.webp 2x
+              "
+              type="image/webp"
+              media="(min-width: 768px)"
+            />
+            <source
+              srcset="
+                ../images/retina-picture/img-tablet.jpg    1x,
+                ../images/retina-picture/img-tablet@2x.jpg 2x
+              "
+              type="image/jpeg"
+              media="(min-width: 768px)"
+            />
+
+            <!-- MOBILE -->
+            <source
+              srcset="
+                ../images/retina-picture/avif/img-mobile.avif    1x,
+                ../images/retina-picture/avif/img-mobile@2x.avif 2x
+              "
+              type="image/avif"
+              media="(max-width: 767px)"
+            />
+            <source
+              srcset="
+                ../images/retina-picture/webp/img-mobile.webp    1x,
+                ../images/retina-picture/webp/img-mobile@2x.webp 2x
+              "
+              type="image/webp"
+              media="(max-width: 767px)"
+            />
+
+            <img
+              srcset="../images/retina-picture/img-mobile@2x.jpg 2x"
+              src="../images/retina-picture/img-mobile.jpg"
+              alt=""
+            />
+          </picture>
+        </li>
+      </ul>
     </div>
   </body>
 </html>
